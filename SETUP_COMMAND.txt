@@ -1,0 +1,113 @@
+═══════════════════════════════════════════════════════════════
+  UNIVERSAL PROJECT DOCUMENTATION SETUP
+═══════════════════════════════════════════════════════════════
+
+📋 COPY THIS COMMAND TO ANY AI IN ANY IDE:
+
+───────────────────────────────────────────────────────────────
+
+Initialize this project with complete documentation structure.
+
+Create the following files based on INIT_PROJECT.md template:
+
+1. START_HERE.md
+   - Entry point explaining documentation hierarchy
+   - Reading order for all docs
+   - Quick start guide
+   - Success checklist
+
+2. README.md
+   - Project purpose and goals
+   - Current implementation status (with ✅)
+   - Future roadmap with priorities (🔴🟡🟢)
+   - Installation and usage instructions
+   - Project structure diagram
+   - API documentation (if applicable)
+   - Troubleshooting guide
+   - Contributing section
+
+3. PROJECT_RULES.md
+   - Mandatory rules (never break)
+   - Development standards
+   - Code quality requirements
+   - Testing requirements
+   - Forbidden practices
+   - Best practices
+   - AI assistant guidelines
+
+4. CONTRIBUTING.md
+   - README-first development workflow
+   - When to update documentation
+   - Code style guidelines
+   - Testing checklist
+   - Commit message format
+   - PR workflow
+
+5. .github/PULL_REQUEST_TEMPLATE.md
+   - Code quality checklist
+   - Testing checklist
+   - Documentation update checklist (MANDATORY)
+   - Related issues section
+
+6. .github/README.md
+   - Reminder to read START_HERE.md first
+
+7. .ai/MEMORY_SYNC_RULE.md
+   - Memory-Documentation sync rule (FOR ALL AIs)
+   - Universal compatibility (Windsurf, Cursor, Copilot, ChatGPT, Claude)
+   - Memory-to-file mapping table
+   - Workflow and examples
+
+8. .windsurf/README_ENFORCEMENT.md (optional, Windsurf-specific)
+   - Windsurf-specific enforcement rules
+   - Session checklist
+   - Core rules reminder
+   - Project context
+
+9. .gitignore
+   - Appropriate patterns for this project type
+
+After creating files:
+- Create permanent memories for README enforcement
+- Create memory for Memory-Documentation Sync rule
+- Create memory with complete project context
+- Create memory with user preferences
+- Add Memory-Documentation Sync rule to PROJECT_RULES.md
+- Add sync mapping table to CONTRIBUTING.md
+- Commit all files to git
+
+IMPORTANT: Explain to user that when you create/update memories in future,
+you will ALSO update the corresponding documentation files to keep them in sync.
+
+Analyze the current project to fill in appropriate content.
+
+───────────────────────────────────────────────────────────────
+
+📝 PROVIDE THESE DETAILS:
+
+Project Name: [Your project name]
+Project Type: [Web app / CLI / Library / API / etc.]
+Tech Stack: [Languages, frameworks, tools]
+Primary Goal: [What does this project do?]
+Current Features: [What's already implemented?]
+Future Goals: [What do you plan to build?]
+
+───────────────────────────────────────────────────────────────
+
+🎯 EXPECTED RESULT:
+
+After running this command, you'll have:
+✅ Complete documentation structure
+✅ AI enforcement mechanisms
+✅ Permanent memories created
+✅ Git-ready project
+✅ Future-proof onboarding
+
+───────────────────────────────────────────────────────────────
+
+💡 FOR EXISTING PROJECTS:
+
+Add this line before the command:
+"Preserve existing documentation and enhance it with this structure."
+
+═══════════════════════════════════════════════════════════════
